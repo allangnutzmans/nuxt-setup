@@ -1,6 +1,5 @@
-import { PrismaClient } from "@prisma/client";
-
-const prisma = new PrismaClient();
+import {defineEventHandler} from "#imports";
+import {prisma} from "~~/server/utils/prisma";
 
 export default defineEventHandler(async () => {
   const users = await prisma.user.findMany();
