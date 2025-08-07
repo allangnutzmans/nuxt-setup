@@ -7,11 +7,24 @@
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare && prisma generate",
+    "type-check": "vue-tsc --noEmit",
+    "db:push": "prisma db push",
+    "db:migrate": "prisma migrate dev",
+    "db:studio": "prisma studio"
   },
   "dependencies": {
+    "@nuxtjs/google-fonts": "^3.2.0",
+    "@prisma/client": "^5.22.0",
     "nuxt": "^4.0.1",
     "vue": "^3.5.18",
     "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/typescript-plugin": "^3.0.5",
+    "prisma": "^5.22.0",
+    "typescript": "^5.9.2",
+    "vue-tsc": "^2.1.10"
   }
 }
